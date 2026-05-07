@@ -1,0 +1,174 @@
+ body {
+         background-color: #f4f6f9;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+/* Navbar personalizado */
+.navbar-custom {
+    background-color: #0b2d63; /* Azul marino */
+}
+        
+.navbar-custom .navbar-brand {
+    font-weight: bold;
+    font-size: 1.5rem;
+}
+
+/* Botones superiores del Navbar */
+.btn-nav {
+    background-color: rgba(255, 255, 255, 0.2);
+    color: white;
+    border-radius: 20px;
+    padding: 5px 15px;
+    border: none;
+    font-size: 0.9rem;
+}
+.btn-nav.active {
+    background-color: rgba(255, 255, 255, 0.4);
+}
+
+/* Panel de Estadísticas */
+.stats-panel {
+    background-color: white;
+    padding: 20px 0;
+    border-bottom: 2px solid #e9ecef;
+    margin-bottom: 15px;
+}
+
+.stat-number {
+    font-size: 2rem;
+    font-weight: bold;
+    line-height: 1;
+}
+
+.stat-label {
+    font-size: 0.85rem;
+    color: #6c757d;
+}
+
+/* Colores de Estadísticas */
+.color-high { 
+    color: #dc3545;
+} /* Rojo */
+
+.color-progress {
+    color: #0b2d63; 
+} /* Azul oscuro */
+
+        
+.color-completed {
+    color: #198754;
+} /* Verde */
+
+        
+.color-total {
+    color: #0d6efd;
+} /* Azul claro */
+
+
+/* Filtros */
+.filter-section {
+    background-color: #e9ecef;
+    padding: 10px 20px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    font-size: 0.9rem;
+}
+
+.filter-label {
+    font-weight: 500;
+    margin-right: 10px;
+    color: #495057;
+}
+
+.btn-filter {
+    border-radius: 20px;
+    padding: 2px 12px;
+    font-size: 0.85rem;
+    margin-right: 5px;
+    background-color: white;
+    border: 1px solid #ced4da;
+    color: #495057;
+}
+
+.btn-filter.active-filter {
+    background-color: #0b2d63;
+    color: white;
+    border-color: #0b2d63;
+}
+
+/* Formulario lateral */
+.form-card {
+    border-radius: 10px;
+    border: 1px solid #dee2e6;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.form-card .card-header {
+    background-color: transparent;
+    border-bottom: none;
+    font-weight: bold;
+    color: #0b2d63;
+    padding-top: 20px;
+}
+
+/* Tarjetas de Tareas */
+.task-card {
+    border-radius: 8px;
+    border: 1px solid #dee2e6;
+    margin-bottom: 15px;
+    background-color: white;
+    border-left-width: 8px; /* Borde grueso a la izquierda */
+    transition: all 0.2s ease;
+}
+        
+.task-card:hover {
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* Bordes de prioridad */
+.border-high {
+    border-left-color: #dc3545;
+}
+
+.border-medium {
+    border-left-color: #fd7e14;
+}
+
+.border-low {
+    border-left-color: #20c997;
+}
+
+.border-completed {
+    border-left-color: #adb5bd; opacity: 0.6;
+}
+
+.task-title {
+    font-weight: 600;
+    color: #0b2d63;
+    margin-bottom: 5px;
+}
+
+/* Checkbox personalizado */
+.task-checkbox {
+    width: 1.5rem;
+    height: 1.5rem;
+    margin-right: 15px;
+    cursor: pointer;
+}
+
+/* Badges personalizados */
+.badge-custom {
+    font-weight: normal;
+    border-radius: 12px;
+    padding: 4px 10px;
+    font-size: 0.75rem;
+}
+        
+/* Títulos de sección de tareas */
+.section-title {
+    font-size: 0.85rem;
+    font-weight: bold;
+    color: #6c757d;
+    text-transform: uppercase;
+    margin-bottom: 15px;
+}      
